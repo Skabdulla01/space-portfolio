@@ -1,0 +1,562 @@
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+  font-family:'Orbitron';
+}
+@keyframes display {
+  0%{
+    scale: 0.5;
+    opacity: 0;
+  }
+
+100%{
+  scale: 1;
+  opacity: 1;
+}
+}
+
+.animate{
+    animation: display linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+}
+
+
+.planet{
+  position: absolute;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+.pages{
+  scroll-snap-align: start;
+}
+
+body{
+  overflow-x: hidden;
+}
+.bg{
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.btns{
+  display: flex;
+  padding: 2vw 2vw 2vw 0vw;
+  gap: 2vw;
+}
+.btn-me{
+  cursor: pointer;
+  height: 6vw;
+  width: 14vw;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6vw;
+  background-color: transparent;
+  border: 2px solid #ffffff3a;
+}
+.btn-me:hover {
+      box-shadow:
+        0 0 25px rgba(255, 255, 255, 0.1),
+        inset -5px -5px 15px rgba(255, 255, 255, 0.05),
+        inset 5px 5px 15px rgba(0, 0, 0, 0.7);
+}
+.paraBtn{
+  font-size: 1.3vw;
+}
+#earthBtn{
+  text-decoration: none;
+  color: #485C79;
+  
+}
+
+.heading{
+    padding-top: 5vw;
+    color: #485C79;
+    font-size: 3vw;
+}
+.para{
+  font-size: 2vw;
+}
+
+
+.earthpng{
+    position: absolute;
+    top: 15px;
+    left:-350px;
+    z-index: -1;
+    border-radius: 50%;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.typewriter {
+        font-size: 3vw;
+        /* font-family: monospace; */
+        overflow: hidden;
+        white-space: nowrap;
+        border-right: 5px solid #485C79;
+        width: 0;
+        animation: typing 3s steps(30, end) forwards, blink 0.5s step-end infinite;
+      }
+
+      @keyframes typing {
+        from { width: 0 }
+        to { width: 10ch } 
+      }
+
+      @keyframes blink {
+        50% { border-color: transparent; }
+      }
+
+.earth{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: aqua; */
+  height: 35vw;
+  width: 95%;
+}
+
+.earthTxt{
+  height: 40vw;
+  /* background-color: pink; */
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.me-img{
+    /* background-color: gray; */
+    height: 35vw;
+   width: 100%;
+  }
+
+  .setcloud:hover{
+     opacity: 1;
+  }
+  .cloud{
+    /* background-color: #FFD700; */
+    position: relative;
+    top: 0vw;
+    left: 0vw;
+    height: 11vw;
+    width: 11vw;
+  }
+  .setcloud{
+    /* background-color: aliceblue; */
+    opacity: 0;
+    height: 40vw;
+    width: 20%; 
+    position: absolute;
+  }
+  .cloudtxt{
+    text-align: center;
+    height: 10vh;
+    width: 19vh;
+    top: 2.3vw;
+    left: 1vw;
+    font-size: 1vw;
+    position: absolute;
+  }
+
+
+
+
+/* mercury.jsx */
+html{
+  scroll-behavior: smooth;
+}
+body{
+  overflow-x: hidden;
+}
+.mercuryimg{
+  height: 46rem;
+  width: 23rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 745px;
+  right: 0px;
+}
+.mercurypng{
+  height: 50rem;
+  width: 45rem;
+  object-fit: cover;
+  border-radius: 50% 0% 0% 50%;
+  position: relative;
+  top: 0px;
+  right: 0px;
+}
+
+
+.skills{
+  border-radius: 23px;
+  padding: 1vw;
+  height: 29vw;
+  width: 65%;
+  background-color: #D9D9D91A;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  animation: display linear;
+  animation-timeline: view();
+  animation-range: entry 0% cover 40%;
+}
+
+.skill{
+  height: 4vw;
+  width: 100%;
+  border-radius: 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo{
+  height: 2.5vw;
+  width: 2.5vw;
+}
+
+@keyframes animaExpbar {
+    0%{
+      width: 0%;
+    }
+    100%{
+      width: 85%;
+    }
+  }
+
+.bar{
+    background-color: #485C79;
+    border-radius: 20px;
+    height: 1vw;
+    width: 56vw;
+  }
+  .progressbar{
+    background-color: #B0BEC5;
+    height: 1vw;
+    border-radius: 20px;
+    animation: animaExpbar 2s ease-in;
+    animation-timeline: view();
+    animation-range: entry 90% cover 0%;
+  }
+
+  .name{
+    color: #B0BEC5;
+  }
+
+
+
+  .glasssssss{
+    width: 750px;
+    height: 120px;
+    border-radius: 50px;
+    border: 2px solid #ffffff3a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: display linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+
+  }
+  .glass-heading{
+    font-size: 3vw;
+    color: #B0BEC5;
+    text-align: center;
+    animation: display linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 15%;
+  }
+  .glass-para{
+    font-size: 2vw;
+    color: #B0BEC5;
+    text-align: center;
+    animation: display linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+  }
+
+
+  .container{
+    height: 37vw;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+  }
+  .containerData{
+    width: 80%;
+  }
+
+  #mainmercury,#mainEarth,#mainSaturn,#mainMars,#mainMoon{
+    height: 100vh;
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  /* saturn.jsx */
+  .Saturnpng{
+    position: absolute;
+    left: -600px;
+    border-radius: 50%;
+    z-index: -1;
+  }
+  .sat-heading{
+    color: #AFA690;
+  }
+
+  .containerSaturn{
+    height: 25vw;
+    width: 45%;
+  }
+  .projectDesc{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #AFA690;
+  }
+
+  .saturnHeading{
+    font-size: 2.3vw;
+  }
+  .saturnPara{
+    font-size: 1.2vw;
+  }
+
+  .saturnDetail{
+    height: 34vw;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-between;
+  }
+
+
+  .projectLaunch{
+    height: 90%;
+    width: 95%;
+    background-color: #ffffff3a;
+    position: fixed;
+    top: 5%;
+    z-index: 2;
+    border-radius: 15px;
+  }
+  .btnLaunch{
+    height: 2vw;
+    width: 2vw;
+    background-color: red;
+    border: 1px solid red;
+    position: fixed;
+    right: 2.5vw;
+    cursor: pointer;
+    z-index: 3;
+    border-radius: 0px 15px 0px 0px;
+  }
+
+
+  a{
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .btn-otp{
+    position: absolute;
+    background-color: transparent;
+    border: 2px solid transparent;
+    font-size: 4vw;
+    height: 12vw;
+    width: 6vw;
+    cursor: pointer;
+  }
+
+  /* mars.jsx */
+
+  .marsimg{
+  height: 45rem;
+  width: 45rem;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  left: -350px; 
+}
+.marspng{
+  /* height: 45vw;
+  width: 55vW; */
+  height: 49rem;
+  width: 49rem;
+  object-fit: cover;
+  border-radius: 50%;
+  position: relative;
+  top: 0px;
+  right: 0px;
+}
+
+  .mars-heading{
+    color: #BB5F55;
+  }
+
+  .box{
+    height: 28vw;
+    width: 55%;
+  }
+
+
+
+  .earth-heading{
+  color: #485C79;
+}
+
+
+  /* moon.jsx */
+
+  .moonimg{
+  top: calc(300vh + 15px);
+
+}
+.moonpng{
+    width: 43rem;
+
+}
+
+  .moon-heading{
+    color: #CDC8C0;
+  }
+
+
+  .outputs{
+  border-radius: 23px;
+  height: 29vw;
+  width: 64%;
+  background-color: #D9D9D91A;
+  display: flex;
+  gap: 0;
+  overflow: hidden;
+  position: relative;
+  }
+
+  .output{
+    height: 29vw;
+    width: 100%;
+    border-radius: 23px;
+  }
+  .nextOp{
+    position: absolute;
+    background-color: transparent;
+    border: 2px solid transparent;
+    font-size: 2vw;
+    height: 6vw;
+    width: 3vw;
+    cursor: pointer;
+  }
+
+  .leftSide{
+    top: 40%;
+    left: 0px;
+    z-index: 2;
+  }
+  .rightSide{
+    top: 40%;
+    right: 0px;
+    z-index: 2;
+  }
+
+  .opDetail{
+    height: 29vw;
+    padding: 1vw;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    position: absolute;
+    z-index: 1;
+  }
+  .opSkill{
+    height: 3.5vw;
+    width: 12.5vw;
+    font-size: 1.5vw;
+    color: black;
+    border-radius: 15px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+
+  /* preloading.jsx */
+
+  @keyframes astronaut {
+    0%{
+      opacity: 0;
+      scale: 0;
+    }
+    50%{
+      opacity: 1;
+      scale: 1;
+    }
+    100%{
+      opacity: 0;
+      scale: 0;
+    }
+  }
+
+  .universePng{
+    width: 100%;
+  }
+  .loading{
+    /* background-color: #AFA690; */
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .spacesuit{
+    /* background-color: #485C79; */
+    height: 35vw;
+    width: 35vw;
+    animation: astronaut 15s linear;
+    animation-fill-mode: forwards;
+  }
+  .bubble{
+    height: 17vw;
+    width: 17vw;
+    position: absolute;
+    left: 30vw;
+    top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+  }
+
+  @media (min-width:450px) {
+    
+  }
